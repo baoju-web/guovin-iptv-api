@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-10 09:03:38,http://go.kdsvip.top/ysp/cctv2
+2026-12-11 11:35:43,http://go.kdsvip.top/ysp/cctv2
 
 📺央视频道,#genre#
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
@@ -7,24 +7,16 @@ CCTV-4,http://go.kdsvip.top/ysp/cctv4
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
+CCTV-15,http://go.kdsvip.top/ysp/cctv15
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-安徽卫视,http://go.kdsvip.top/ysp/ahws
-重庆卫视,http://go.kdsvip.top/ysp/cqws
-广西卫视,http://go.kdsvip.top/ysp/gxws
-海南卫视,http://go.kdsvip.top/ysp/hainws
-吉林卫视,http://go.kdsvip.top/ysp/jlws
-内蒙古卫视,http://go.kdsvip.top/ysp/nmgws
-宁夏卫视,http://go.kdsvip.top/ysp/nxws
-青海卫视,http://go.kdsvip.top/ysp/qhws
-山西卫视,http://go.kdsvip.top/ysp/sxiws
-三沙卫视,http://go.kdsvip.top/ysp/ssws
-天津卫视,http://go.kdsvip.top/ysp/tjws
-西藏卫视,http://go.kdsvip.top/ysp/xzws
+贵州卫视,http://go.kdsvip.top/ysp/gzws
+新疆卫视,http://go.kdsvip.top/ysp/xjws
+云南卫视,http://go.kdsvip.top/ysp/wnws
 
 ☘️山东频道,#genre#
 山东生活,http://ls.qingting.fm/live/60260.m3u8
@@ -36,11 +28,11 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
-Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv
-Viutv,http://r.jdshipin.com/vSJvl
-Viutv,http://r.jdshipin.com/TcKr2
 Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
+Viutv,http://r.jdshipin.com/TcKr2
+Viutv,http://r.jdshipin.com/vSJvl
+Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv
 无线新闻,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbxw
 
 🎬电影频道,#genre#
@@ -50,10 +42,9 @@ Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
-精品体育,https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8
 精品体育,https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9b30ca7.m3u8
+精品体育,https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8
 精品体育,https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8
-足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
 
 🪁动画频道,#genre#
 七龙珠,https://live.ottiptv.cc/huya/11601966
@@ -73,8 +64,8 @@ Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 笑傲江湖,https://live.ottiptv.cc/huya/23865142
 天龙八部,https://live.metshop.top/huya/23903123
 鹿鼎记,https://live.metshop.top/huya/23650774
-仙剑奇侠传,https://live.metshop.top/yy/1382749903
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
+仙剑奇侠传,https://live.metshop.top/yy/1382749903
 三国演义,https://live.ottiptv.cc/huya/11602081
 三国演义,https://live.metshop.top/huya/11602081
 水浒传,http://live.ottiptv.cc/huya/26355860
@@ -82,5 +73,5 @@ Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 新白娘子传奇,https://live.ottiptv.cc/yy/1354490667
 新白娘子传奇,https://live.metshop.top/yy/1354490667
 封神榜,https://live.ottiptv.cc/huya/29465849
-射雕英雄传,https://live.metshop.top/huya/23824164
 射雕英雄传,https://live.ottiptv.cc/huya/23824164
+射雕英雄传,https://live.metshop.top/huya/23824164
