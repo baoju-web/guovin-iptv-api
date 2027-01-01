@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 10:49:56,http://cdn5.163189.xyz/163189/rthk33
+2027-01-02 02:30:21,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -8,13 +8,17 @@ CCTV-2,http://cdn5.163189.xyz/163189/cctv2
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
+CCTV-14,https://php.jdshipin.com/TVOD/iptv.php?id=cctv14
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
+CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
+CCTV-16,https://cdn.qd.je/163189.php?id=cctv16
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 CCTV-17,http://go.kdsvip.top/ysp/cctv17
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
+广东卫视,http://go.kdsvip.top/ysp/gdws
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 
@@ -22,25 +26,26 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 山东生活,http://ls.qingting.fm/live/60260.m3u8
 
 🌊港·澳·台,#genre#
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,http://cdn5.163189.xyz/163189/fct2
 翡翠台,https://cdn.qd.je/163189.php?id=jade
 翡翠台,http://cdn5.163189.xyz/163189/jade
-翡翠台,https://10.fast.hidns.vip/163189/fct/
+翡翠台,http://cdn10.123.rr.kg/163189/fct/
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+翡翠台,http://cdn5.163189.xyz/163189/fct2
 翡翠台,http://cdn5.163189.xyz/163189/hlfct
+翡翠台,https://10.fast.hidns.vip/163189/fct/
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
-凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
-凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw
-凤凰资讯,https://cdn.qd.je/163189/fhzx
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
+凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
+凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/
 凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
+凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 Viutv,http://r.jdshipin.com/TcKr2
-Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Viutv,http://r.jdshipin.com/vSJvl
 无线新闻,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbxw
 
@@ -52,13 +57,14 @@ Viutv,http://r.jdshipin.com/vSJvl
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
+广东体育,https://2.fast.hidns.vip/163189/gdty
 精品体育,https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
 
 🪁动画频道,#genre#
 浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
-七龙珠,https://live.metshop.top/huya/11601966
 七龙珠,https://live.ottiptv.cc/huya/11601966
+七龙珠,https://live.metshop.top/huya/11601966
 海绵宝宝,https://live.metshop.top/douyu/3949681
 中华小当家,https://live.metshop.top/huya/11342413
 猫和老鼠,https://lbds.us.ci/11352879
@@ -75,10 +81,10 @@ Viutv,http://r.jdshipin.com/vSJvl
 笑傲江湖,https://live.ottiptv.cc/huya/23865142
 天龙八部,https://live.metshop.top/huya/23903123
 鹿鼎记,https://live.metshop.top/huya/23650774
-仙剑奇侠传,https://live.metshop.top/yy/1382749903
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
-三国演义,https://live.metshop.top/huya/11602081
+仙剑奇侠传,https://live.metshop.top/yy/1382749903
 三国演义,https://live.ottiptv.cc/huya/11602081
+三国演义,https://live.metshop.top/huya/11602081
 水浒传,https://live.ottiptv.cc/yy/1353873252
 水浒传,http://live.ottiptv.cc/huya/26355860
 新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969
@@ -86,5 +92,5 @@ Viutv,http://r.jdshipin.com/vSJvl
 新白娘子传奇,https://live.ottiptv.cc/yy/1354490667
 封神榜,https://lbds.us.ci/29465849
 封神榜,https://live.ottiptv.cc/huya/29465849
-射雕英雄传,https://live.metshop.top/huya/23824164
 射雕英雄传,https://live.ottiptv.cc/huya/23824164
+射雕英雄传,https://live.metshop.top/huya/23824164
